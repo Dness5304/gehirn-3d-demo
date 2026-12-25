@@ -10,12 +10,16 @@ Stand: 24.12.2026, in Arbeit
 
 ## Was man sieht
 
-Jeder Punkt ist eine Notiz, jede Linie eine Verknüpfung. Die Farben stehen für die Bereiche: Gedächtnis, Suche & Sprache, Nachtprüfung, Haus, Server, Regeln & Ampel, Lernen und Ziele.
+Jeder Punkt ist eine Notiz, jede Linie eine Verknüpfung. Die Farben stehen für die Bereiche: Gedächtnis, Suche & Sprache, Nachtprüfung, Haus, Server, Regeln & Ampel, Lernen, Ziele, Recht und Pflege.
 
 - Bereich oder Punkt anklicken: hinfliegen und lesen
-- Volltextsuche und Notiz-Chat (in der Demo eine einfache Suche mit Quellenangabe, kein Sprachmodell)
-- Rundflug, Live-Test, Fehler-Test und Solo-Gehirn
+- Volltextsuche
+- Notiz-Chat mit den Bereichen Gehirn, Recht, Pflege und Privat, mit Quellenangabe, Mikrofon und Vorlesen
+- Privat-Tresor: In der Demo öffnet ihn jede PIN ab 6 Zeichen, die Einträge sind erfunden
+- Rundflug, Live-Test, Fehler-Test, Solo-Gehirn und Kosmos-Modus
 - Leertaste hält die Drehung an, Esc zeigt alles, R springt zurück
+
+Die Antworten im Chat sind in der Demo vorbereitet, hier läuft kein Sprachmodell. Im Original schreibt Whisper das Gesprochene mit und Gemma 3 formuliert die Antwort, beides auf dem eigenen Server. Vorgelesen wird mit der Stimme des Browsers.
 
 ## Was das echte Gehirn heute macht
 
@@ -42,7 +46,7 @@ Irgendwann soll es ohne Cloud-KI auskommen: lokal, mit eigenem Wissen, das es se
 
 ## Daten
 
-Alle Notizen hier sind für die Demo geschrieben. Private Notizen, Adressen und Zugangsdaten sind nicht enthalten. Die Seite lädt nichts von fremden Servern nach und hat keine Verbindung zu meinem System. Nur die drei Zahlen unten links stammen vom echten Gehirn, Stand 24.12.2026.
+Alle Notizen hier sind für die Demo geschrieben. Private Notizen, Adressen und Zugangsdaten sind nicht enthalten. Die Seite lädt nichts von fremden Servern nach und hat keine Verbindung zu meinem System. Auch die angezeigten Zahlen sind erfunden.
 
 ## Selbst ansehen
 
@@ -58,4 +62,4 @@ Danach `http://localhost:8000` aufrufen.
 
 Three.js r147 mit Bloom-Effekt, sonst reines HTML, CSS und JavaScript. Die Lizenz der Bibliothek steht in `THIRD-PARTY-NOTICES.txt`.
 
-Ideen und Kritik gern als Issue.
+Wer es nachbaut oder eine bessere Lösung kennt: Ideen und Kritik gern als Issue.
