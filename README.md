@@ -6,7 +6,7 @@ Das ist die Vorführversion von meinem lokalen Wissensspeicher. Zu Hause läuft 
 
 Am besten am PC oder Tablet. Am Handy geht es auch, der Aufbau dauert ein paar Sekunden.
 
-Stand: 24.12.2026, in Arbeit
+Stand: 29.12.2026, in Arbeit
 
 ## Was man sieht
 
@@ -20,6 +20,8 @@ Jeder Punkt ist eine Notiz, jede Linie eine Verknüpfung. Die Farben stehen für
 - Leertaste hält die Drehung an, Esc zeigt alles, R springt zurück
 
 Die Antworten im Chat sind in der Demo vorbereitet, hier läuft kein Sprachmodell. Im Original schreibt Whisper das Gesprochene mit und Gemma 3 formuliert die Antwort, beides auf dem eigenen Server. Vorgelesen wird mit der Stimme des Browsers.
+
+Mehr zum Aufbau steht im Repo [KI-Gehirn auf dem NAS](https://github.com/Dness5304/ki-gehirn-nas). Alle Projekte auf einen Blick: [PROJEKTE.md](https://github.com/Dness5304/ki-gehirn-nas/blob/main/PROJEKTE.md)
 
 ## Was das echte Gehirn heute macht
 
